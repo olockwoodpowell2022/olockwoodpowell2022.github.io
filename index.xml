@@ -45,7 +45,7 @@ font-style: inherit;">aes</span>(</span>
 background-color: null;
 font-style: inherit;">x =</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">reorder</span>(receiver_player_name, yards_per_game), <span class="at" style="color: #657422;
+font-style: inherit;">reorder</span>(player_label, yards_per_game), <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">weight =</span> yards_per_game</span>
 <span id="cb1-6">    ),</span>
@@ -70,7 +70,7 @@ font-style: inherit;">aes</span>(</span>
 background-color: null;
 font-style: inherit;">x =</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">reorder</span>(receiver_player_name, yards_per_game), <span class="at" style="color: #657422;
+font-style: inherit;">reorder</span>(player_label, yards_per_game), <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">weight =</span> yards_per_game</span>
 <span id="cb1-13">    ),</span>
@@ -95,7 +95,7 @@ font-style: inherit;">aes</span>(</span>
 background-color: null;
 font-style: inherit;">x =</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">reorder</span>(receiver_player_name, yards_per_game),</span>
+font-style: inherit;">reorder</span>(player_label, yards_per_game),</span>
 <span id="cb1-20">      <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">y =</span> yards_per_game <span class="sc" style="color: #5E5E5E;
